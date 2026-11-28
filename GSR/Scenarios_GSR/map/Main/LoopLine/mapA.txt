@@ -13,7 +13,7 @@ $distMapA=$dist1+$distHKR_T2;
 	Irregularity.Change(0.0007,0.0012,0.0002,60,25,60);
 	Structure['rail'].Put(0,0,-2.55,-4.33,-30,0,0,3,);
 	Structure['rail'].Put('2',0,-2.55,-4.33,-30,0,0,3,);
-	Repeater['Rail'].Begin0(0,3,4.99,5,'rail');
+	Repeater['Rail'].Begin0('1',3,4.99,5,'rail');
 	Repeater['Rail2'].Begin0('2',3,4.99,5,'rail');
 	rollingNoise.Change($run25m);
 	Track['ground'].Position(0,-3.64,0,0);
