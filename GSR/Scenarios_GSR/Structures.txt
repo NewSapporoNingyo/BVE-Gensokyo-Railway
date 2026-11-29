@@ -232,7 +232,7 @@ tunwallR,Structures\4_Other\lopoli_houses\x\acc\wall\wall_houseR04_5mdark.x
 tunwallR-long,Structures\4_Other\lopoli_houses\x\acc\wall\wall_houseR04_5mdarklong.x
 stapier,Structures\3_GeneralStr\Wall\pier.x
 #train
-E129F,Structures\2_Str_Trains\E131(E129)\e131\e131Mc.x
+E129F,Structures\2_Str_Trains\E131(E129)\e131\e131Mc.x #--kme--comment:"E129 Series Front car"
 E129B,Structures\2_Str_Trains\E131(E129)\e131\e130Tc_end.x
 E129F1,Structures\2_Str_Trains\E131(E129)\e131\e131Mc2.x
 E129B1,Structures\2_Str_Trains\E131(E129)\e131\e130Tc_end2.x
